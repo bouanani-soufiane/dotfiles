@@ -1,0 +1,15 @@
+themes {
+    aurora-night {
+        fg 216 222 233
+        bg 15 17 23
+        black 27 31 42
+        red 255 107 107
+        green 61 220 151
+        yellow 249 199 79
+        blue 97 175 239
+        magenta 199 125 255
+        cyan 86 207 225
+        white 229 233 240
+        orange 255 159 67
+    }
+}
